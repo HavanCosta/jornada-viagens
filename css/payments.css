@@ -26,19 +26,39 @@
   grid-column: span 2;
 }
 
+/* PACOTES DE VIAGENS */
+.payments .content-container .image-gallery .image.first {
+  background: url(../img/japao-mobile-1.png) no-repeat;
+  background-size: cover;
+}
+
+.payments .content-container .image-gallery .image.second {
+  background: url(../img/japao-mobile-2.png) no-repeat;
+  background-size: cover;
+}
+
+.payments .content-container .image-gallery .image.thirdy {
+  background: url(../img/japao-mobile-3.png) no-repeat;
+  background-size: cover;
+}
+
+.payments .content-container .image-gallery .image.colspan-2 {
+  grid-column: span 2;
+}
+
 @media screen and (min-width: 768px) {
   .payments .content-container .image-gallery .image.first {
-    background: url(../img/bag-tablet.png) no-repeat;
+    background: url(../img/japao-tablet-1.png) no-repeat;
     background-size: cover;
   }
 
   .payments .content-container .image-gallery .image.second {
-    background: url(../img/passport-tablet.png) no-repeat;
+    background: url(../img/japao-tablet-2.png) no-repeat;
     background-size: cover;
   }
 
   .payments .content-container .image-gallery .image.thirdy {
-    background: url(../img/persons-tablet.png) no-repeat;
+    background: url(../img/japao-tablet-3.png) no-repeat;
     background-size: cover;
   }
 }
